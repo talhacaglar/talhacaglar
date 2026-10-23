@@ -13,7 +13,8 @@ and picking up new things faster. I also want to know how it works under the hoo
 
 ### `~/projects`
 
-- **[Clar Focus](https://github.com/talhacaglar/Clar-Focus)** — Tasks, Pomodoro and focus controls for Arch + Hyprland.
+- **[Stretch Buddies](https://github.com/talhacaglar/stretch-buddies)** — Stardew-style stretch breaks for Omarchy. A one-minute neck and back stretch every 20 minutes.
+- **[Omarchy Focus](https://github.com/talhacaglar/omarchy-focus)** — Pomodoro, task queue and site blocker for Omarchy, with a live countdown in the bar.
 - **[archsweep](https://github.com/talhacaglar/archsweep)** — An opt-in terminal cleaner for Arch-based systems. Small and direct.
 - **[PrintHub](https://github.com/talhacaglar/PrintHub)** — Network printers, toner stock and Active Directory in one desktop app.
 - **[DTR](https://github.com/talhacaglar/tui-translator)** — Instant Turkish translation with DeepL, without leaving the terminal.
@@ -23,7 +24,7 @@ and picking up new things faster. I also want to know how it works under the hoo
 
 ### `~/setup`
 
-`arch linux` · `hyprland` · `python` · `shell` · `typescript` · `sqlite` — [dotfiles](https://github.com/talhacaglar/dotfiles)
+`arch linux` · `omarchy` · `hyprland` · `python` · `qml` · `shell` · `typescript` · `sqlite` — [dotfiles](https://github.com/talhacaglar/dotfiles)
 
 ### `~/contact`
 
