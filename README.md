@@ -1,29 +1,33 @@
 # Talha Çağlar
 
-Final-year Computer Engineering student building AI and LLM applications with Python and FastAPI, alongside native Linux desktop tools. Focused on structured outputs, deterministic guardrails and local-first software.
+I build AI applications with Python and FastAPI, with a focus on structured model outputs, tool calling and error handling. I’m a final-year Computer Engineering student at Sakarya University of Applied Sciences, looking for a **16-week, full-time AI engineering internship starting in February 2027**.
 
-## AI & ML
+[Portfolio](https://talhacaglar.github.io/) · [AI résumé](https://talhacaglar.github.io/resume/Talha-Caglar-CV-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/talhacaglarr/)
 
-- **[3D Nose Simulation](https://github.com/talhacaglar/Marmara-Bolgesi-Hackathon)** — Local 3D head reconstruction and rhinoplasty editing (12 tools in mm/degrees) from phone photos; built the multi-view FLAME fit and camera alignment (`Python`, `PyTorch`, `MediaPipe`, `FastAPI`, `three.js`).
-- **[Akıllı Ekstre](https://talhacaglar.github.io/#projects)** *(private repo · overview)* — Bank statement analyzer keeping math in deterministic services while limiting the optional LLM layer to Pydantic-validated catalog copy (`Python`, `FastAPI`, `Pydantic`, `OpenAI API`, `Next.js`).
-- **[Short Video Automation](https://talhacaglar.github.io/#projects)** *(private repo · overview)* — Multi-provider LLM pipeline (Gemini, Claude, OpenRouter) for voiced vertical videos and transcript-based clip extraction (`Python`, `faster-whisper`, `FFmpeg`).
-- **[Lexis](https://github.com/talhacaglar/Lexis)** — Local-first dictionary and SM-2 trainer with Pydantic-validated Gemini lookups (`Python`, `PyQt6`, `SQLite` · AUR: `lexis-git`).
+## Selected work
 
-## Desktop & Systems
+### [Akıllı Ekstre](https://talhacaglar.github.io/projects/akilli-ekstre/)
 
-- **[Omarchy Focus](https://github.com/talhacaglar/omarchy-focus)** — Pomodoro timer, task queue and site blocker in the Omarchy bar with a shared SQLite CLI (`Python`, `QML` · AUR: `omarchy-focus`).
-- **[Pritingo](https://github.com/talhacaglar/pritingo)** — Reliable Linux printing for Canon PIXMA E400 printers with guided two-sided layout (`C++`, `Qt`, `QML` · AUR: `pritingo`).
-- **[Stretch Buddies](https://github.com/talhacaglar/stretch-buddies)** — Stardew-style desk stretch reminders for Omarchy in 8 languages (`QML`).
-- **[PrintHub](https://github.com/talhacaglar/PrintHub)** — Network printer, toner inventory and Active Directory/SNMP management built during my İşbir internship (`Electron`, `Express`, `SQLite`).
+Python calculates bank statement totals. A language model can choose reviewed explanations, but it cannot write amounts. I validate the selection with Pydantic before displaying or caching it. The case study uses synthetic data. [Architecture and tests](https://github.com/talhacaglar/akilli-ekstre-showcase).
 
-[All repositories](https://github.com/talhacaglar?tab=repositories)
+### [Lexis](https://github.com/talhacaglar/Lexis)
 
-## Stack
+A local-first vocabulary trainer. I separated unknown words from network failures and limited retries to transient errors. [31 offline AI service tests](https://github.com/talhacaglar/Lexis/blob/main/tests/test_ai_service.py) cover the integration.
 
-- **AI & LLM:** Python, PyTorch, MediaPipe, OpenAI / Claude / Gemini APIs, Pydantic, Structured Outputs, MCP
-- **Engineering:** FastAPI, TypeScript, Next.js, C++/Qt, QML, PostgreSQL, SQLite, pytest
-- **Environment:** Arch Linux, Hyprland, Omarchy ([dotfiles](https://github.com/talhacaglar/dotfiles))
+### [Short Video Automation](https://talhacaglar.github.io/projects/short-video/)
 
-## Links
+I connected four model interfaces to a pipeline that turns scripts into narrated videos and selects clips from transcripts. For [my Honda NSX short](https://www.youtube.com/shorts/cAa7b0g7oU0), I synced 3D transitions with the narration. [Pipeline and tests](https://github.com/talhacaglar/short-video-automation-showcase).
 
-[Portfolio](https://talhacaglar.github.io/) · [Resume (EN)](https://talhacaglar.github.io/resume/Talha-Caglar-CV-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/talhacaglarr/) · [Email](mailto:talhacaglarr@proton.me)
+### [MCP Chat for Gemini](https://talhacaglar.github.io/projects/mcp-chat-gemini/)
+
+I adapted an Anthropic Academy course project to Gemini and implemented MCP client and server exercises for in-memory documents. [Terminal replay and design notes](https://github.com/talhacaglar/mcp-chat-gemini).
+
+### [3D Nose Simulation](https://github.com/talhacaglar/Marmara-Bolgesi-Hackathon)
+
+I built the multi-view fit and profile alignment in a four-person hackathon team. In one [synthetic benchmark](https://github.com/talhacaglar/Marmara-Bolgesi-Hackathon/blob/main/geometry/DURUM.md), refinement reduced 3D midline error from 1.94 to 0.73 mm. The geometry stage ran in 5.1–6.0 seconds on five images on a GTX 1650. [English README](https://github.com/talhacaglar/Marmara-Bolgesi-Hackathon/blob/b3105d9dae676b5df881a0f2b3ecb82a819d871d/README.en.md).
+
+## Tools I ship
+
+[Omarchy Focus](https://github.com/talhacaglar/omarchy-focus) shares a SQLite task queue between a Linux desktop widget and a CLI. I built [PrintHub](https://github.com/talhacaglar/PrintHub) during my İşbir internship to discover printers and track toner inventory.
+
+[All repositories](https://github.com/talhacaglar?tab=repositories) · [Email](mailto:talhacaglarr@proton.me)
